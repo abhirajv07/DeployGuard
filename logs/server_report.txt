@@ -1,0 +1,28 @@
+================================
+      DEPLOYGUARD MONITOR
+================================
+
+1. Server Hostname:
+LAPTOP-EH1DJ34T
+
+2. Current Date:
+Sat Dec 19 09:00:08 UTC 2026
+
+3. Server Uptime:
+ 09:00:08 up 31 min,  1 user,  load average: 0.08, 0.04, 0.00
+
+4. Memory Usage:
+               total        used        free      shared  buff/cache   available
+Mem:           3.7Gi       406Mi       3.0Gi       4.1Mi       316Mi       3.3Gi
+Swap:          1.0Gi          0B       1.0Gi
+
+5. Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdd       1007G  1.7G  954G   1% /
+
+6. IP Address:
+172.23.163.74 
+
+================================
+     MONITORING COMPLETED
+================================
